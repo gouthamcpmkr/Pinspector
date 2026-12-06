@@ -1,0 +1,36 @@
+{
+  "id": "lm2596",
+  "name": "LM2596",
+  "category": "Power",
+  "aliases": ["LM2596S", "LM2596 Buck Converter Module", "DC-DC Step Down Module"],
+  "package": "Breakout module with trimpot",
+  "image": "/images/lm2596.webp",
+  "thumbnail": "/thumbnail/lm2596.webp",
+  "summary": "Adjustable step-down (buck) converter module. Takes a higher DC input voltage and brings it down to a lower, regulated output — commonly used to power 5V or 3.3V electronics from a battery or higher-voltage supply. Output voltage is set with the onboard potentiometer.",
+  "specs": [
+    { "label": "Type", "value": "Step-down (buck) switching regulator" },
+    { "label": "Input voltage", "value": "4.5V - 40V" },
+    { "label": "Output voltage", "value": "1.25V - 37V (adjustable)" },
+    { "label": "Max output current", "value": "3A (with adequate cooling)" },
+    { "label": "Switching frequency", "value": "150kHz" }
+  ],
+  "pins": [
+    { "number": 1, "name": "VIN+", "function": "Input +volt" },
+    { "number": 2, "name": "VIN-", "function": "Input ground" },
+    { "number": 3, "name": "VOUT+", "function": "Regulated output" },
+    { "number": 4, "name": "VOUT-", "function": "Output ground" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://www.ti.com/lit/ds/symlink/lm2596.pdf" },
+    { "label": "Manufacturer page", "url": "https://www.ti.com/" },
+    { "label": "How to Use LM2596", "url": "https://www.instructables.com/How-to-Use-DC-to-DC-Buck-Converter-LM2596/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["MT3608", "tp4056", "5v-relay-module", "lm358"],
+  "related_ex": ["MP1584", "XL4015", "MT3608", "LM317", "TPS5430"]
+}

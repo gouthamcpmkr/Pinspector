@@ -1,0 +1,35 @@
+{
+  "id": "hc-sr04",
+  "name": "HC-SR04 Ultrasonic",
+  "category": "Sensors",
+  "aliases": ["HC-SR04", "Ultrasonic Distance Sensor"],
+  "package": "4-pin module",
+  "image": "/images/hc-sr04.webp",
+  "thumbnail": "/thumbnail/hc-sr04.webp",
+  "summary": "Ultrasonic distance sensor — sends a sound pulse and times the echo to measure distance. Cheap, simple, and one of the most common beginner sensors for obstacle detection or parking-sensor style projects.",
+  "specs": [
+    { "label": "Interface", "value": "Digital (Trigger + Echo pulses)" },
+    { "label": "Supply voltage", "value": "5V" },
+    { "label": "Range", "value": "2cm - 400cm" },
+    { "label": "Measuring angle", "value": "~15°" }
+  ],
+  "pins": [
+    { "number": 1, "name": "VCC", "function": "Power supply (5V)" },
+    { "number": 2, "name": "TRIG", "function": "Trigger input (send a 10µs pulse to start measurement)" },
+    { "number": 3, "name": "ECHO", "function": "Echo output (pulse width = distance)" },
+    { "number": 4, "name": "GND", "function": "Ground" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf" },
+    { "label": "Manufacturer page", "url": "https://www.sparkfun.com/"},
+    { "label": "ESP32 with HC-SR04", "url": "https://randomnerdtutorials.com/esp32-hc-sr04-ultrasonic-arduino/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["soil-moisture-sensor", "dht11", "hc05", "bno086"],
+  "related_ex": ["jsn-sr04t", "vl53l0x", "hc-sr501-pir", "ir-obstacle-sensor", "us-100-ultrasonic"]
+}

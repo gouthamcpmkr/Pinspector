@@ -1,0 +1,58 @@
+{
+  "id": "arduino-uno-r3",
+  "name": "Arduino Uno R3",
+  "category": "MCUs",
+  "aliases": ["Arduino Uno", "ATmega328P Board"],
+  "package": "30-pin header board",
+  "image": "/images/arduino-uno-r3.webp",
+  "thumbnail": "/thumbnail/arduino-uno-r3.webp",
+  "summary": "The classic beginner microcontroller board, built around the ATmega328P chip. Simple, reliable, huge community support — the default choice for first electronics projects, though it has no built-in Wi-Fi/Bluetooth.",
+  "specs": [
+    { "label": "MCU", "value": "ATmega328P, 16MHz" },
+    { "label": "Digital I/O", "value": "14 pins (6 support PWM)" },
+    { "label": "Analog input", "value": "6 pins (A0-A5)" },
+    { "label": "Flash memory", "value": "32KB" },
+    { "label": "Operating voltage", "value": "5V (recommended input 7-12V via VIN)" }
+  ],
+  "pins": [
+    { "number": 1, "name": "VIN", "function": "Unregulated power input" },
+    { "number": 2, "name": "GND", "function": "Ground" },
+    { "number": 3, "name": "5V", "function": "Regulated 5V output" },
+    { "number": 4, "name": "3V3", "function": "Regulated 3.3V output" },
+    { "number": 5, "name": "RESET", "function": "Reset (active low)" },
+    { "number": 6, "name": "A0", "function": "Analog input 0" },
+    { "number": 7, "name": "A1", "function": "Analog input 1" },
+    { "number": 8, "name": "A2", "function": "Analog input 2" },
+    { "number": 9, "name": "A3", "function": "Analog input 3" },
+    { "number": 10, "name": "A4 (SDA)", "function": "Analog input 4 / I2C data" },
+    { "number": 11, "name": "A5 (SCL)", "function": "Analog input 5 / I2C clock" },
+    { "number": 12, "name": "AREF", "function": "Analog reference voltage" },
+    { "number": 13, "name": "D0 (RX)", "function": "Digital I/O / UART receive" },
+    { "number": 14, "name": "D1 (TX)", "function": "Digital I/O / UART transmit" },
+    { "number": 15, "name": "D2", "function": "Digital I/O, external interrupt" },
+    { "number": 16, "name": "D3 (PWM)", "function": "Digital I/O, PWM" },
+    { "number": 17, "name": "D4", "function": "Digital I/O" },
+    { "number": 18, "name": "D5 (PWM)", "function": "Digital I/O, PWM" },
+    { "number": 19, "name": "D6 (PWM)", "function": "Digital I/O, PWM" },
+    { "number": 20, "name": "D7", "function": "Digital I/O" },
+    { "number": 21, "name": "D8", "function": "Digital I/O" },
+    { "number": 22, "name": "D9 (PWM)", "function": "Digital I/O, PWM" },
+    { "number": 23, "name": "D10 (PWM/SS)", "function": "Digital I/O, PWM, SPI chip select" },
+    { "number": 24, "name": "D11 (PWM/MOSI)", "function": "Digital I/O, PWM, SPI data out" },
+    { "number": 25, "name": "D12 (MISO)", "function": "Digital I/O, SPI data in" },
+    { "number": 26, "name": "D13 (SCK)", "function": "Digital I/O, SPI clock, onboard LED" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf" },
+    { "label": "Manufacturer page", "url": "https://store.arduino.cc/products/arduino-uno-rev3" },
+    { "label": "Get Started with Arduino", "url": "https://docs.arduino.cc/hardware/uno-rev3/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["esp32-wroom-32", "raspberry-pi-pico", "esp8266-nodemcu"],
+  "related_ex": ["arduino-nano", "arduino-mega-2560", "atmega328p", "arduino-uno-r4"]
+}

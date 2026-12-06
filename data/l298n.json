@@ -1,0 +1,44 @@
+{
+  "id": "l298n",
+  "name": "L298N",
+  "category": "Modules",
+  "aliases": ["L298N Motor Driver Module", "Dual H-Bridge Motor Driver"],
+  "package": "Breakout module with heatsink",
+  "image": "/images/l298n.webp",
+  "thumbnail": "/thumbnail/l298n.webp",
+  "summary": "Dual H-bridge motor driver module. Controls the direction and speed of two DC motors, or one stepper motor, from logic-level signals — the go-to cheap driver for beginner robotics and RC car builds.",
+  "specs": [
+    { "label": "Motor supply voltage", "value": "5V - 35V" },
+    { "label": "Logic supply", "value": "5V (onboard regulator, or external)" },
+    { "label": "Max output current", "value": "~2A per channel (with heatsink)" },
+    { "label": "Channels", "value": "Dual H-bridge (2 DC motors or 1 stepper)" }
+  ],
+  "pins": [
+    { "number": 1, "name": "12V", "function": "Supply voltage in" },
+    { "number": 2, "name": "GND", "function": "Ground" },
+    { "number": 3, "name": "5V", "function": "Regulated output/input)" },
+    { "number": 4, "name": "IN1", "function": "Motor A in 1" },
+    { "number": 5, "name": "IN2", "function": "Motor A in 2" },
+    { "number": 6, "name": "IN3", "function": "Motor B in 1" },
+    { "number": 7, "name": "IN4", "function": "Motor B in 2" },
+    { "number": 8, "name": "ENA", "function": "Motor A speed(PWM)" },
+    { "number": 9, "name": "ENB", "function": "Motor B speed(PWM)" },
+    { "number": 10, "name": "OUT1", "function": "Motor A out 1" },
+    { "number": 11, "name": "OUT2", "function": "Motor A out 2" },
+    { "number": 12, "name": "OUT3", "function": "Motor B out 1" },
+    { "number": 13, "name": "OUT4", "function": "Motor B out 2" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://www.st.com/resource/en/datasheet/l298.pdf" },
+    { "label": "Manufacturer page", "url": "https://www.st.com/en/motor-drivers/l298.html" },
+    { "label": "Interface L298N Module with Arduino", "url": "https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["L293D", "A4988", "ESP32-WROOM-32"],
+  "related_ex": ["TB6612FNG", "DRV8833", "ULN2003"]
+}

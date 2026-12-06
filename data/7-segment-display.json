@@ -1,0 +1,40 @@
+{
+  "id": "7-segment-display",
+  "name": "7-Segment Display",
+  "category": "Displays",
+  "aliases": ["Single Digit 7-Segment", "7-Seg LED Display"],
+  "package": "10-pin (single digit)",
+  "image": "/images/7-segment-display.webp",
+  "thumbnail": "/thumbnail/7-segment-display.webp",
+  "summary": "Displays a single digit (0-9) using 7 LED segments plus a decimal point. Comes in two types — common cathode and common anode — which wire up oppositely, so check which type you have before wiring. Pin layout below is the widely-used generic 10-pin layout; exact pin order can vary slightly by manufacturer, so double-check against your specific part.",
+  "specs": [
+    { "label": "Type", "value": "Common cathode or common anode (check your part)" },
+    { "label": "Segments", "value": "7 + decimal point" },
+    { "label": "Forward voltage", "value": "~2V per segment (typical red)" },
+    { "label": "Current per segment", "value": "10-20mA (needs a current-limiting resistor)" }
+  ],
+  "pins": [
+    { "number": 1, "name": "E", "function": "Segment E" },
+    { "number": 2, "name": "D", "function": "Segment D" },
+    { "number": 3, "name": "COM", "function": "Common cathode/anode" },
+    { "number": 4, "name": "C", "function": "Segment C" },
+    { "number": 5, "name": "DP", "function": "Decimal point" },
+    { "number": 6, "name": "B", "function": "Segment B" },
+    { "number": 7, "name": "A", "function": "Segment A" },
+    { "number": 8, "name": "COM", "function": "Common cathode/anode (duplicate pin)" },
+    { "number": 9, "name": "F", "function": "Segment F" },
+    { "number": 10, "name": "G", "function": "Segment G" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://components101.com/sites/default/files/component_datasheet/7%20Segment%20Display%20Datasheet.pdf"},
+    { "label": "7 Segment Display with Arduino Tutorial", "url": "https://lastminuteengineers.com/seven-segment-arduino-tutorial/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["ssd1306-oled", "16x2-lcd-i2c", "nokia-5110-lcd"],
+  "related_ex" : ["4-digit-7-segment-display", "tm1637-4-digit-display", "max7219-led-matrix", "ws2812b"]
+}

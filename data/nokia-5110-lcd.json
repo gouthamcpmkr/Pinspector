@@ -1,0 +1,38 @@
+{
+  "id": "nokia-5110-lcd",
+  "name": "Nokia 5110 LCD",
+  "category": "Displays",
+  "aliases": ["PCD8544 LCD", "Nokia 5110 Display Module"],
+  "package": "8-pin SPI module",
+  "image": "/images/nokia-5110-lcd.webp",
+  "thumbnail": "/thumbnail/nokia-5110-lcd.webp",
+  "summary": "Small 84x48 monochrome LCD, from Nokia phones, now sold as a cheap breakout module. Uses the PCD8544 controller. Runs on SPI and needs 3.3V — most modules aren't 5V tolerant, so check before connecting directly to a 5V board.",
+  "specs": [
+    { "label": "Controller", "value": "PCD8544" },
+    { "label": "Resolution", "value": "84 x 48 pixels" },
+    { "label": "Interface", "value": "SPI" },
+    { "label": "Supply voltage", "value": "3.3V (most modules not 5V tolerant)" }
+  ],
+  "pins": [
+    { "number": 1, "name": "RST", "function": "Reset (active low)" },
+    { "number": 2, "name": "CE (CS)", "function": "Chip select" },
+    { "number": 3, "name": "DC", "function": "Data/command select" },
+    { "number": 4, "name": "DIN (MOSI)", "function": "Serial data input" },
+    { "number": 5, "name": "CLK (SCLK)", "function": "Serial clock" },
+    { "number": 6, "name": "VCC", "function": "Power supply (3.3V)" },
+    { "number": 7, "name": "BL", "function": "Backlight control" },
+    { "number": 8, "name": "GND", "function": "Ground" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://www.sparkfun.com/datasheets/LCD/Monochrome/Nokia5110.pdf" },
+    { "label": "Interface Nokia 5110 LCD Display with Arduino", "url": "https://lastminuteengineers.com/nokia-5110-lcd-arduino-tutorial/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["ssd1306-oled", "16x2-lcd-i2c", "7-segment-display"],
+  "related_ex": ["st7789-tft", "ili9341-tft", "max7219-led-matrix"]
+}

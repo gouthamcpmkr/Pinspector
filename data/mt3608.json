@@ -1,0 +1,37 @@
+{
+  "id": "mt3608",
+  "name": "MT3608",
+  "category": "Power",
+  "aliases": ["MT3608 Boost Converter", "DC-DC Step Up Module"],
+  "package": "Breakout module with trimpot",
+  "image": "/images/mt3608.webp",
+  "thumbnail": "/thumbnail/mt3608.webp",
+  "summary": "Adjustable step-up (boost) converter module — the opposite of the LM2596. Takes a lower DC input voltage and boosts it to a higher regulated output, commonly used to get 9V/12V from a single battery. Output voltage is set with the onboard potentiometer. Some modules only expose the 4 power pins (IN+/IN-/OUT+/OUT-); SW and FB are internal on those and not physically accessible.",
+  "specs": [
+    { "label": "Type", "value": "Step-up (boost) switching regulator" },
+    { "label": "Input voltage", "value": "2V - 24V" },
+    { "label": "Output voltage", "value": "5V - 28V (adjustable)" },
+    { "label": "Max output current", "value": "~2A (depends on input voltage)" },
+    { "label": "Switching frequency", "value": "1.2MHz" }
+  ],
+  "pins": [
+    { "number": 1, "name": "IN+", "function": "Input voltage positive" },
+    { "number": 2, "name": "IN-", "function": "Input ground" },
+    { "number": 3, "name": "OUT+", "function": "Boosted output positive" },
+    { "number": 4, "name": "OUT-", "function": "Output ground" },
+    { "number": 5, "name": "SW", "function": "Internal switching node (inductor connection) — not present on all modules" },
+    { "number": 6, "name": "FB", "function": "Feedback pin, sets output voltage via the onboard trimpot — not present on all modules" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://www.olimex.com/Products/Breadboarding/BB-PWR-3608/resources/MT3608.pdf"},
+    { "label": "How to Use MT3608", "url": "https://www.instructables.com/DC-DC-Boost-Converter-MT3608/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["lm2596", "tp4056", "5v-relay-module", "lm358"],
+  "related_ex": ["xl6009", "xl4015", "lm2596s-adj"]
+}

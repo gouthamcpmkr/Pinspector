@@ -1,0 +1,35 @@
+{
+  "id": "dht11",
+  "name": "DHT11",
+  "category": "Sensors",
+  "aliases": ["DHT-11", "Digital Temperature Humidity Sensor Module"],
+  "package": "3-pin PCB module",
+  "image": "/images/dht11.webp",
+  "thumbnail": "/thumbnail/dht11.webp",
+  "summary": "Simple digital temperature and humidity sensor. Cheap and beginner-friendly, but slow (1 reading per second) and low-accuracy compared to DHT22/ BME280 — fine for basic weather stations or learning projects, not for precise measurements.",
+  "specs": [
+    { "label": "Interface", "value": "Single-wire digital (proprietary protocol)" },
+    { "label": "Supply voltage", "value": "3.3V - 5.5V" },
+    { "label": "Humidity range", "value": "20% - 90% RH, ±5% accuracy" },
+    { "label": "Temperature range", "value": "0°C - 50°C, ±2°C accuracy" },
+    { "label": "Sampling rate", "value": "1 reading per second" }
+  ],
+  "pins": [
+    { "number": 1, "name": "VCC", "function": "Power supply" },
+    { "number": 2, "name": "DATA (OUT)", "function": "Single-wire digital data output" },
+    { "number": 3, "name": "GND", "function": "Ground" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf" },
+    { "label": "Manufacturer page", "url": "http://www.aosong.com/en/" },
+    { "label": "DHT11 with ESP32", "url": "https://randomnerdtutorials.com/esp32-dht11-dht22-temperature-humidity-sensor-arduino-ide/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["soil-moisture-sensor", "hc-sr04", "hc05", "bno086"],
+  "related_ex": ["DHT22", "BME280", "SHT31", "AM2302", "LM35"]
+}

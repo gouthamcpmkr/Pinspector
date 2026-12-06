@@ -1,0 +1,47 @@
+{
+"id": "l293d",
+"name": "L293D",
+"category": "Modules",
+"aliases": ["L293D Motor Driver IC", "Quadruple Half-H Driver"],
+"package": "DIP-16",
+"image": "/images/l293d.webp",
+"thumbnail": "/thumbnail/l293d.webp",
+"summary": "Dual H-bridge motor driver IC. Drives two DC motors (or one stepper) with built-in flyback diodes — lighter-duty, lower-current alternative to the L298N, popular for small robot chassis kits.",
+"specs": [
+    { "label": "Motor supply (Vcc2)", "value": "4.5V - 36V" },
+    { "label": "Logic supply (Vcc1)", "value": "5V" },
+    { "label": "Max output current", "value": "600mA per channel (1.2A peak)" },
+    { "label": "Channels", "value": "Dual H-bridge (2 DC motors or 1 stepper)" }
+],
+"pins": [
+    { "number": 1, "name": "1,2EN", "function": "Enable channel 1 (motor A)" },
+    { "number": 2, "name": "1A", "function": "Input 1 - motor A direction" },
+    { "number": 3, "name": "1Y", "function": "Output 1 - to motor A terminal" },
+    { "number": 4, "name": "GND", "function": "Ground" },
+    { "number": 5, "name": "GND", "function": "Ground" },
+    { "number": 6, "name": "2Y", "function": "Output 2 - to motor A terminal" },
+    { "number": 7, "name": "2A", "function": "Input 2 - motor A direction" },
+    { "number": 8, "name": "VCC2", "function": "Motor supply voltage" },
+    { "number": 9, "name": "3,4EN", "function": "Enable channel 2 (motor B)" },
+    { "number": 10, "name": "3A", "function": "Input 3 - motor B direction" },
+    { "number": 11, "name": "3Y", "function": "Output 3 - to motor B terminal" },
+    { "number": 12, "name": "GND", "function": "Ground" },
+    { "number": 13, "name": "GND", "function": "Ground" },
+    { "number": 14, "name": "4Y", "function": "Output 4 - to motor B terminal" },
+    { "number": 15, "name": "4A", "function": "Input 4 - motor B direction" },
+    { "number": 16, "name": "VCC1", "function": "Logic supply voltage, 5V" }
+],
+"links": [
+    { "label": "Datasheet", "url": "https://www.ti.com/lit/ds/symlink/l293.pdf" },
+    { "label": "Control DC Motors with L293D", "url": "https://lastminuteengineers.com/l293d-dc-motor-arduino-tutorial/"},
+    { "label": "Bluetooth Car Project", "url": "https://www.hackster.io/agarwalkrishna3009/arduino-diy-mobile-bluetooth-hc-05-controlled-rc-car-ecda65"}
+],
+"buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+],
+"related": ["L298N","A4988"],
+"related_ex": ["TB6612FNG", "DRV8833", "ULN2003"]
+}

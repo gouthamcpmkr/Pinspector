@@ -1,0 +1,37 @@
+{
+"id": "hc05",
+"name": "HC-05",
+"category": "Modules",
+"aliases": ["HC-05 Bluetooth Module", "Serial Bluetooth Module"],
+"package": "Breakout module",
+"image": "/images/hc05.webp",
+"thumbnail": "/thumbnail/hc05.webp",
+"summary": "Serial (SPP) Bluetooth module for wireless UART communication. Can act as master or slave, making it a simple way to add wireless control or telemetry to Arduino-class boards.",
+"specs": [
+    { "label": "Operating voltage", "value": "3.3V - 5V (logic is 3.3V, needs level shifting on RX for 5V MCUs)" },
+    { "label": "Default baud rate", "value": "9600bps (data mode), 38400bps (AT command mode)" },
+    { "label": "Range", "value": "~10m (class 2)" },
+    { "label": "Mode", "value": "Master or Slave (set via AT commands)" }
+],
+"pins": [
+    { "number": 1, "name": "EN/KEY", "function": "Pull HIGH to enter AT command mode; floating/LOW = data mode" },
+    { "number": 2, "name": "VCC", "function": "Power supply, 3.3-5V" },
+    { "number": 3, "name": "GND", "function": "Ground" },
+    { "number": 4, "name": "TXD", "function": "Transmit - connect to microcontroller RX" },
+    { "number": 5, "name": "RXD", "function": "Receive - connect to microcontroller TX (use a voltage divider from 5V)" },
+    { "number": 6, "name": "STATE", "function": "Goes HIGH when paired/connected" }
+],
+"links": [
+    { "label": "Datasheet", "url": "https://components101.com/sites/default/files/component_datasheet/HC-05%20Datasheet.pdf" },
+    { "label": "Interfacing HC05 BT Module with Arduino", "url": "https://lastminuteengineers.com/hc05-bluetooth-arduino-tutorial/"},
+    { "label": "Bluetooth Car Project", "url": "https://www.hackster.io/agarwalkrishna3009/arduino-diy-mobile-bluetooth-hc-05-controlled-rc-car-ecda65"}
+],
+"buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+],
+"related": ["esp32-wroom-32", "esp8266-nodemcu", "dht11", "l298n", "l293d"],
+"related_ex": ["HC-06", "NRF24L01", "RN42"]
+}

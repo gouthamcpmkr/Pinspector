@@ -1,0 +1,37 @@
+{
+"id": "5v-relay-module",
+"name": "5V Relay Module",
+"category": "Power",
+"aliases": ["SRD-05VDC-SL-C Relay Module", "1-Channel Relay Board"],
+"package": "Breakout module (SRD-05VDC-SL-C relay + driver transistor)",
+"image": "/images/5v-relay-module.webp",
+"thumbnail": "/thumbnail/5v-relay-module.webp",
+"summary": "Single-channel relay board that lets a low-voltage logic signal (5V) switch a high-power AC or DC load. Isolates the microcontroller from mains-level circuits — go-to part for controlling lamps, pumps, and appliances.",
+"specs": [
+    { "label": "Coil/trigger voltage", "value": "5V" },
+    { "label": "Coil power draw", "value": "~0.36W (~71mA)" },
+    { "label": "Max switching load", "value": "10A @ 250VAC / 10A @ 30VDC" },
+    { "label": "Trigger type", "value": "Active LOW (most common boards)" }
+],
+"pins": [
+    { "number": 1, "name": "VCC", "function": "Module logic power, 5V" },
+    { "number": 2, "name": "GND", "function": "Ground" },
+    { "number": 3, "name": "IN", "function": "Trigger input - LOW energizes the relay on most boards" },
+    { "number": 4, "name": "COM", "function": "Common terminal for the switched load" },
+    { "number": 5, "name": "NO", "function": "Normally Open - closes when relay is energized" },
+    { "number": 6, "name": "NC", "function": "Normally Closed - opens when relay is energized" }
+],
+"links": [
+    { "label": "Datasheet (SRD-05VDC-SL-C relay)", "url": "https://www.circuitbasics.com/wp-content/uploads/2015/11/SRD-05VDC-SL-C-Datasheet.pdf" },
+    { "label": "Setting up a 5V relay with Arduino", "url":"https://www.circuitbasics.com/setting-up-a-5v-relay-on-the-arduino/"},
+    { "label": "Relay + Air Valve Project", "url": "https://projecthub.arduino.cc/ejshea/1-channel-relay-module-and-air-valve-fbcf17"}
+],
+"buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+],
+"related": ["L298N", "l293d", "lm2596", "mt3608"],
+"related_ex": ["ULN2003", "Solid State Relay", "Optocoupler Module"]
+}

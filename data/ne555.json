@@ -1,0 +1,39 @@
+{
+  "id": "ne555",
+  "name": "NE555",
+  "category": "ICs",
+  "aliases": ["555 Timer", "NE555P", "555 IC"],
+  "package": "DIP-8",
+  "image": "/images/ne555.webp",
+  "thumbnail": "/thumbnail/ne555.webp",
+  "summary": "The classic 555 timer IC used to generate precise time delays or oscillating signals. — astable mode for repeating pulses (like blinking LEDs or tone generation), monostable mode for a single timed pulse. One of the most widely used ICs ever made.",
+  "specs": [
+    { "label": "Supply voltage", "value": "4.5V - 16V" },
+    { "label": "Package", "value": "DIP-8 / SOIC-8" },
+    { "label": "Modes", "value": "Astable, Monostable, Bistable" },
+    { "label": "Output current", "value": "Up to 200mA" }
+  ],
+  "pins": [
+    { "number": 1, "name": "GND", "function": "Ground" },
+    { "number": 2, "name": "TRIGGER", "function": "Starts timing cycle when pulled low" },
+    { "number": 3, "name": "OUTPUT", "function": "Timer output" },
+    { "number": 4, "name": "RESET", "function": "Resets timer (active low)" },
+    { "number": 5, "name": "CONTROL VOLTAGE", "function": "Adjusts threshold voltage (often left with a small capacitor to ground)" },
+    { "number": 6, "name": "THRESHOLD", "function": "Ends timing cycle when voltage exceeds 2/3 VCC" },
+    { "number": 7, "name": "DISCHARGE", "function": "Discharges timing capacitor" },
+    { "number": 8, "name": "VCC", "function": "Power supply" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://www.ti.com/lit/ds/symlink/ne555.pdf" },
+    { "label": "Manufacturer page", "url": "https://www.ti.com/product/NE555" },
+    { "label": "NE555: 3 Useful Circuits", "url": "https://www.friendlywire.com/tutorials/ne555/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["lm358", "cd4017", "74hc595"],
+  "related_ex": ["atmega328p", "lm393"]
+}

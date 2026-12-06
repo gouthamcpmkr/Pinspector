@@ -1,0 +1,46 @@
+{
+"id": "cd4017",
+"name": "CD4017",
+"category": "ICs",
+"aliases": ["CD4017 Decade Counter", "4017 Johnson Counter"],
+"package": "DIP-16",
+"image": "/images/cd4017.webp",
+"thumbnail": "/thumbnail/cd4017.webp",
+"summary": "CMOS decade counter/divider IC. Turns a stream of clock pulses into 10 sequential decoded outputs (Q0-Q9) — the classic partner for a 555 timer in LED chasers, sequencers, and simple event counters.",
+"specs": [
+    { "label": "Supply voltage (VDD)", "value": "3V - 15V (18V absolute max)" },
+    { "label": "Quiescent current", "value": "~20µA @ 5V" },
+    { "label": "Outputs", "value": "10 decoded outputs (Q0-Q9) + 1 Carry Out" },
+    { "label": "Max output power dissipation", "value": "100mW per output transistor" }
+],
+"pins": [
+    { "number": 1, "name": "Q5", "function": "Decoded output 5" },
+    { "number": 2, "name": "Q1", "function": "Decoded output 1" },
+    { "number": 3, "name": "Q0", "function": "Decoded output 0" },
+    { "number": 4, "name": "Q2", "function": "Decoded output 2" },
+    { "number": 5, "name": "Q6", "function": "Decoded output 6" },
+    { "number": 6, "name": "Q7", "function": "Decoded output 7" },
+    { "number": 7, "name": "Q3", "function": "Decoded output 3" },
+    { "number": 8, "name": "GND", "function": "Ground (VSS)" },
+    { "number": 9, "name": "Q8", "function": "Decoded output 8" },
+    { "number": 10, "name": "Q9", "function": "Decoded output 9" },
+    { "number": 11, "name": "Q4", "function": "Decoded output 4" },
+    { "number": 12, "name": "CO", "function": "Carry Out - pulses high after every 10 clocks, for cascading" },
+    { "number": 13, "name": "CI", "function": "Clock Inhibit - HIGH pauses counting, LOW enables it" },
+    { "number": 14, "name": "CLOCK", "function": "Clock input - counter advances on rising edge" },
+    { "number": 15, "name": "MR", "function": "Master Reset - HIGH resets counter to Q0" },
+    { "number": 16, "name": "VDD", "function": "Positive supply voltage" }
+],
+"links": [
+    { "label": "Datasheet", "url": "https://www.ti.com/product/CD4017B" },
+    { "label": "CD4017 Tutorial", "url": "https://www.build-electronic-circuits.com/4000-series-integrated-circuits/ic-4017/"}
+],
+"buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+],
+"related": ["NE555", "74HC595", "LM358"],
+"related_ex": ["CD4026", "SN74LS90"]
+}

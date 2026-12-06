@@ -1,0 +1,40 @@
+{
+  "id": "bno086",
+  "name": "BNO086",
+  "category": "Sensors",
+  "aliases": ["BNO080", "9-axis IMU"],
+  "package": "LGA-28",
+  "image": "/images/bno086.webp",
+  "thumbnail": "/thumbnail/bno086.webp",
+  "summary": "9-axis IMU with on-chip sensor fusion — outputs ready-to-use orientation data. Instead of raw accelerometer/ gyroscope/ magnetometer values, it outputs ready-to-use orientation data so the host MCU doesn't need to run its own fusion algorithm. Supports I2C, SPI, and UART; protocol is selected using the PS0/PS1 pins. Interface pin names shown are chip-accurate, but exact 28-pad LGA numbering isn't verified against the datasheet here — check before PCB layout.",
+  "specs": [
+    { "label": "Interface", "value": "I2C, SPI, UART (selected via PS0/PS1)" },
+    { "label": "Supply voltage", "value": "1.71V - 3.6V" },
+    { "label": "Package", "value": "LGA-28, 3.0 x 3.0 mm" }
+  ],
+  "pins": [
+    { "number": 1, "name": "VCC", "function": "Power supply" },
+    { "number": 2, "name": "GND", "function": "Ground" },
+    { "number": 3, "name": "SCL/SCLK", "function": "I2C clock / SPI clock" },
+    { "number": 4, "name": "SDA/SI", "function": "I2C data / SPI MISO" },
+    { "number": 5, "name": "AD0", "function": "I2C address select" },
+    { "number": 6, "name": "CS", "function": "SPI chip select" },
+    { "number": 7, "name": "INT", "function": "Interrupt output" },
+    { "number": 8, "name": "RST", "function": "Reset (active low)" },
+    { "number": 9, "name": "PS1", "function": "Protocol select bit 1" },
+    { "number": 10, "name": "PS0", "function": "Protocol select bit 0" },
+    { "number": 11, "name": "BOOT", "function": "Boot mode select" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://docs.sparkfun.com/SparkFun_VR_IMU_Breakout_BNO086_QWIIC/assets/component_documentation/BNO080_085-Datasheet_v1.16.pdf" },
+    { "label": "BNO08x Tutorial", "url": "https://how2electronics.com/high-accuracy-pitch-roll-yaw-with-esp32-bno08x-imu/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["dht11", "hc-sr04", "hc05"],
+  "related_ex": ["mpu6050", "lsm9ds1", "icm20948", "bno055", "icm20602"]
+}

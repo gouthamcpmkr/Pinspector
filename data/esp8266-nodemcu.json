@@ -1,0 +1,62 @@
+{
+  "id": "esp8266-nodemcu",
+  "name": "ESP8266 (NodeMCU)",
+  "category": "MCUs",
+  "aliases": ["NodeMCU v1.0", "NodeMCU DevKit", "ESP-12E Board", "Amica NodeMCU"],
+  "package": "30-pin DevKit board",
+  "image": "/images/esp8266-nodemcu.webp",
+  "thumbnail": "/thumbnail/esp8266-nodemcu.webp",
+  "summary": "Cheap Wi-Fi microcontroller board built around the ESP8266 chip, the predecessor to the ESP32. No Bluetooth, fewer GPIO pins than an ESP32, but very popular for simple Wi-Fi projects. Full 30-pin layout below is the common Amica NodeMCU V1.0 board — power/ground pins repeat across the header, and the S1/S2/S3/SC/S0/SK flash pins can vary slightly by manufacturer, so check against your specific board.",
+  "specs": [
+    { "label": "MCU", "value": "ESP8266, single-core, 80/160MHz" },
+    { "label": "Wireless", "value": "Wi-Fi 802.11 b/g/n only (no Bluetooth)" },
+    { "label": "Flash", "value": "4MB (typical)" },
+    { "label": "Usable GPIO", "value": "~11 pins" },
+    { "label": "Supply voltage", "value": "5V via VIN (USB), 3.3V logic" }
+  ],
+  "pins": [
+    { "number": 1, "name": "A0", "function": "Analog input (0-3.3V via onboard divider)" },
+    { "number": 2, "name": "G", "function": "Ground" },
+    { "number": 3, "name": "VU", "function": "VIN, 5V USB power input" },
+    { "number": 4, "name": "S3", "function": "Connected to onboard flash (SD3), avoid using" },
+    { "number": 5, "name": "S2", "function": "Connected to onboard flash (SD2), avoid using" },
+    { "number": 6, "name": "S1", "function": "Connected to onboard flash (SD1), avoid using" },
+    { "number": 7, "name": "SC", "function": "Connected to onboard flash (CLK), avoid using" },
+    { "number": 8, "name": "S0", "function": "Connected to onboard flash (SD0), avoid using" },
+    { "number": 9, "name": "SK", "function": "Connected to onboard flash (CMD), avoid using" },
+    { "number": 10, "name": "G", "function": "Ground" },
+    { "number": 11, "name": "3V3", "function": "3.3V power output" },
+    { "number": 12, "name": "EN", "function": "Chip enable" },
+    { "number": 13, "name": "RST", "function": "Reset (active low)" },
+    { "number": 14, "name": "G", "function": "Ground" },
+    { "number": 15, "name": "VU", "function": "VIN, 5V USB power input (duplicate pin)" },
+    { "number": 16, "name": "TX", "function": "GPIO1, UART0 TX" },
+    { "number": 17, "name": "RX", "function": "GPIO3, UART0 RX" },
+    { "number": 18, "name": "D8", "function": "GPIO15, SPI CS, boot mode select" },
+    { "number": 19, "name": "D7", "function": "GPIO13, SPI MOSI" },
+    { "number": 20, "name": "D6", "function": "GPIO12, SPI MISO" },
+    { "number": 21, "name": "D5", "function": "GPIO14, SPI CLK" },
+    { "number": 22, "name": "G", "function": "Ground" },
+    { "number": 23, "name": "3V3", "function": "3.3V power output" },
+    { "number": 24, "name": "D4", "function": "GPIO2, onboard LED, boot mode select" },
+    { "number": 25, "name": "D3", "function": "GPIO0, boot mode select" },
+    { "number": 26, "name": "D2", "function": "GPIO4, commonly used as I2C SDA" },
+    { "number": 27, "name": "D1", "function": "GPIO5, commonly used as I2C SCL" },
+    { "number": 28, "name": "D0", "function": "GPIO16, wake from deep sleep, no PWM/interrupt" },
+    { "number": 29, "name": "G", "function": "Ground" },
+    { "number": 30, "name": "VU", "function": "VIN, 5V USB power input (duplicate pin)" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf" },
+    { "label": "Manufacturer page", "url": "https://www.espressif.com/en/products/modules/" },
+    { "label": "Getting Started with ESP8266", "url": "https://randomnerdtutorials.com/esp8266-pinout-reference-gpios/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["esp32-wroom-32", "Arduino-Uno-R3", "Raspberry-Pi-Pico"],
+  "related_ex": ["ESP32-S3", "ESP32-C3", "STM32F103C8T6"]
+}

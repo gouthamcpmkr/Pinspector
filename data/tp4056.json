@@ -1,0 +1,36 @@
+{
+  "id": "tp4056",
+  "name": "TP4056",
+  "category": "Power",
+  "aliases": ["TP4056 Li-ion Charger Module", "TP4056 with Protection", "Type-C TP4056"],
+  "package": "Breakout module",
+  "image": "/images/tp4056.webp",
+  "thumbnail": "/thumbnail/tp4056.webp",
+  "summary": "Single-cell Li-ion/Li-Po battery charger module. Charges from USB (Micro-USB or USB-C depending on the board). This covers the common 'with protection' version, which adds a separate protection chip (DW01A + FS8205A) to prevent over-discharge, over-current, and short circuit — plain TP4056-only boards exist too and skip the OUT+/OUT- pins.",
+  "specs": [
+    { "label": "Charge current", "value": "Up to 1A (adjustable via a resistor on some boards)" },
+    { "label": "Input voltage", "value": "4.5V - 5.5V (via USB)" },
+    { "label": "Charge voltage", "value": "4.2V" },
+    { "label": "Protection", "value": "Over-charge, over-discharge, over-current, short-circuit (protected variant)" }
+  ],
+  "pins": [
+    { "number": 1, "name": "IN+ (VCC)", "function": "USB input +ve" },
+    { "number": 2, "name": "IN- (GND)", "function": "USB input ground" },
+    { "number": 3, "name": "B+", "function": "Battery +" },
+    { "number": 4, "name": "B-", "function": "Battery -" },
+    { "number": 5, "name": "OUT+", "function": "Output +" },
+    { "number": 6, "name": "OUT-", "function": "Output -" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf" },
+    { "label": "How to Use TP4056", "url": "https://www.instructables.com/Lithium-ion-Battery-Charger-Using-TP-4056-Easy/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["lm2596", "MT3608", "5v-relay-module"],
+  "related_ex": ["lm2596", "mt3608", "mcp73831", "18650-battery-holder", "bq24074"]
+}

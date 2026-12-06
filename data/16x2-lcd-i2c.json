@@ -1,0 +1,46 @@
+{
+  "id": "16x2-lcd-i2c",
+  "name": "16x2 LCD (I2C)",
+  "category": "Displays",
+  "aliases": ["16x2 Character LCD", "1602 LCD", "HD44780 LCD"],
+  "package": "16-pin header (HD44780 controller)",
+  "image": "/images/16x2-lcd-i2c.webp",
+  "thumbnail": "/thumbnail/16x2-lcd-i2c.webp",
+  "summary": "16-character, 2-line text display using the standard HD44780 controller. Most hobbyists add a small I2C backpack board on top — it solders directly onto all 16 pins and exposes just 4 wires (GND, VCC, SDA, SCL) to connect to your MCU, so you don't have to wire all 16 pins yourself.",
+  "specs": [
+    { "label": "Display", "value": "16 characters x 2 lines" },
+    { "label": "Controller", "value": "HD44780 (or compatible)" },
+    { "label": "Supply voltage", "value": "5V" },
+    { "label": "With I2C backpack", "value": "4 external pins (GND, VCC, SDA, SCL), I2C address usually 0x27 or 0x3F" }
+  ],
+  "pins": [
+    { "number": 1, "name": "VSS", "function": "Ground" },
+    { "number": 2, "name": "VDD", "function": "Power supply" },
+    { "number": 3, "name": "V0", "function": "Contrast adjustment (potentiometer)" },
+    { "number": 4, "name": "RS", "function": "Register select (command/data)" },
+    { "number": 5, "name": "R/W", "function": "Read/Write select" },
+    { "number": 6, "name": "E", "function": "Enable (clock/latch signal)" },
+    { "number": 7, "name": "D0", "function": "Data bit 0" },
+    { "number": 8, "name": "D1", "function": "Data bit 1" },
+    { "number": 9, "name": "D2", "function": "Data bit 2" },
+    { "number": 10, "name": "D3", "function": "Data bit 3" },
+    { "number": 11, "name": "D4", "function": "Data bit 4" },
+    { "number": 12, "name": "D5", "function": "Data bit 5" },
+    { "number": 13, "name": "D6", "function": "Data bit 6" },
+    { "number": 14, "name": "D7", "function": "Data bit 7" },
+    { "number": 15, "name": "A (LED+)", "function": "Backlight anode" },
+    { "number": 16, "name": "K (LED-)", "function": "Backlight cathode" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://www.sparkfun.com/datasheets/LCD/HD44780.pdf" },
+    { "label": "ESP32 + LCD Tutorial", "url": "https://randomnerdtutorials.com/esp32-esp8266-i2c-lcd-arduino-ide/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["ssd1306-oled", "nokia-5110-lcd", "7-segment-display"],
+  "related_ex": ["20x4-lcd-i2c", "st7789-tft", "max7219-led-matrix"]
+}

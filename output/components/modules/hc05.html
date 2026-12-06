@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HC-05 Pinout & Datasheet Summary | Pinspector</title>
+<meta name="description" content="Serial (SPP) Bluetooth module for wireless UART communication. Can act as master or slave, making it a simple way to add wireless control or telemetry to A">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="HC-05 Pinout & Datasheet Summary | Pinspector">
+<meta property="og:description" content="Serial (SPP) Bluetooth module for wireless UART communication. Can act as master or slave, making it a simple way to add wireless control or telemetry to A">
+<meta property="og:url" content="https://pinspector.com/components/modules/hc05.html">
+<meta property="og:image" content="https://pinspector.com/src/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HC-05 Pinout & Datasheet Summary">
+<meta name="twitter:description" content="Serial (SPP) Bluetooth module for wireless UART communication. Can act as master or slave, making it a simple way to add wireless control or telemetry to A">
+<meta name="twitter:image" content="https://pinspector.com/src/og-default.png">
+
+<link rel="canonical" href="https://pinspector.com/components/modules/hc05.html">
+
+<link rel="icon" type="image/svg+xml" href="/icon.svg" /> <!-- Standard PNG favicons (Google Search & Android) -->
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+<link rel="manifest" href="/manifest.json">
+<link rel="shortcut icon" href="/favicon.ico" /> <!-- Apple Touch Icon for iOS -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&family=Stack+Sans+Notch:wght@200..700&family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logobox">
+      <a href="/"><img src="/src/logo.png" alt="Pinspector Logo" srcset=""></a>
+      <a href="/" class="logo">Pinspector</a></div>
+    <input id = "searchbar" type="search" placeholder="Search by Name (ex: NE555, etc)">
+
+    <div class="nav-links"><a href="/category/displays.html">Displays</a>
+<a href="/category/power.html">Power</a>
+<a href="/category/ics.html">ICs</a>
+<a href="/category/modules.html">Modules</a>
+<a href="/category/mcus.html">MCUs</a>
+<a href="/category/sensors.html">Sensors</a></div>
+
+  </nav>
+
+  <div class="breadcrumb">
+    <a href="/">Home</a> / <a href="/category/modules.html">Modules</a> / HC-05
+  </div>
+
+  
+  <div class="namebox"><h1>HC-05</h1><a href="/category/modules.html"><span class="tag">Modules</span></a></div>
+  <p class="aliases">Also known as: HC-05 Bluetooth Module, Serial Bluetooth Module</p>
+
+  <div class="details-grid">
+    <div class="box image">
+      <img src="/images/hc05.webp" alt="HC-05 pinout diagram">
+    </div>
+    <div class="box pins">
+      <table class="pin-table">
+    <thead><tr><th>Pin</th><th>Name</th><th>Function</th></tr></thead>
+    <tbody><tr><td>1</td><td>EN/KEY</td><td>Pull HIGH to enter AT command mode; floating/LOW = data mode</td></tr>
+<tr><td>2</td><td>VCC</td><td>Power supply, 3.3-5V</td></tr>
+<tr><td>3</td><td>GND</td><td>Ground</td></tr>
+<tr><td>4</td><td>TXD</td><td>Transmit - connect to microcontroller RX</td></tr>
+<tr><td>5</td><td>RXD</td><td>Receive - connect to microcontroller TX (use a voltage divider from 5V)</td></tr>
+<tr><td>6</td><td>STATE</td><td>Goes HIGH when paired/connected</td></tr></tbody>
+  </table>
+    </div>
+    <div class="box description">
+      <h2>Summary</h2>
+      <p>Serial (SPP) Bluetooth module for wireless UART communication. Can act as master or slave, making it a simple way to add wireless control or telemetry to Arduino-class boards.</p>
+      <ul><li><strong>Operating voltage:</strong> 3.3V - 5V (logic is 3.3V, needs level shifting on RX for 5V MCUs)</li><li><strong>Default baud rate:</strong> 9600bps (data mode), 38400bps (AT command mode)</li><li><strong>Range:</strong> ~10m (class 2)</li><li><strong>Mode:</strong> Master or Slave (set via AT commands)</li></ul>
+    </div>
+  </div>
+
+  <div class="external-links">
+    <div class="links">
+      <h2>Reference links</h2>
+      <a href="https://components101.com/sites/default/files/component_datasheet/HC-05%20Datasheet.pdf" target="_blank" rel="noopener noreferrer">Datasheet</a> &nbsp;|&nbsp; <a href="https://lastminuteengineers.com/hc05-bluetooth-arduino-tutorial/" target="_blank" rel="noopener noreferrer">Interfacing HC05 BT Module with Arduino</a> &nbsp;|&nbsp; <a href="https://www.hackster.io/agarwalkrishna3009/arduino-diy-mobile-bluetooth-hc-05-controlled-rc-car-ecda65" target="_blank" rel="noopener noreferrer">Bluetooth Car Project</a>
+    </div>
+
+    <div class="related"><h2>Related components</h2><a href="/components/mcus/esp32-wroom-32.html">ESP32-WROOM-32</a> <a href="/components/mcus/esp8266-nodemcu.html">ESP8266 (NodeMCU)</a> <a href="/components/sensors/dht11.html">DHT11</a> <a href="/components/modules/l298n.html">L298N</a> <a href="/components/modules/l293d.html">L293D</a></div>
+  </div>
+  <!-- <div class="buybox">                     -->
+  <!--   <h2>Buy this component:</h2>           -->
+  <!--   <a href="/error.html" target="_blank" rel="noopener noreferrer">Amazon</a> &nbsp;|&nbsp; <a href="/error.html" target="_blank" rel="noopener noreferrer">Robu.in</a> &nbsp;|&nbsp; <a href="/error.html" target="_blank" rel="noopener noreferrer">flipkart</a> &nbsp;|&nbsp; <a href="/error.html" target="_blank" rel="noopener noreferrer">aliexpress</a>  -->
+  <!--   <div class="ads">space for ads</div>   -->
+  <!-- </div>                                   -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-left">
+        <div class="footer-logobox">
+          <a href="/"><img src="/src/logo.png" alt="Pinspector Logo" srcset=""></a>
+          <a href="/" class="logo">Pinspector</a>
+        </div>
+        <div class="footer-links">
+          <a class="footlink" href="/index.html">Home Page</a>
+          <a class="footlink" href="/about.html">About Us</a>
+          <a class="footlink" href="/termsofservice.html">Terms of Service</a>
+          <a class="footlink" href="/privacypolicy.html">Privacy Policy</a>
+          <a class="footlink" href="/contactus.html">Contact Us</a>
+          <a class="footlink" href="https://ko-fi.com/pinspector" target="_blank" rel="noopener noreferrer">Buy me a coffee</a>
+        </div>
+      </div>
+      <div class="footer-right">
+        <p>Found this useful?<br>
+            Notice a mistake or have a component to suggest? <a href="/contactus.html">Write to us</a>.<br>
+            If Pinspector saved you a search, consider <a href="https://ko-fi.com/pinspector" target="_blank" rel="noopener noreferrer">buying me a coffee</a>
+             — it helps keep the site running and growing.
+        </p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2026 Pinspector. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="/scripts/searchbar.js"></script>
+</body>
+</html>

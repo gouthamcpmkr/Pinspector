@@ -1,0 +1,40 @@
+
+{
+"id": "lm358",
+"name": "LM358",
+"category": "ICs",
+"aliases": ["LM358 Dual Op-Amp", "LM358N"],
+"package": "DIP-8 / SOIC-8",
+"image": "/images/lm358.webp",
+"thumbnail": "/thumbnail/lm358.webp",
+"summary": "Dual operational amplifier IC. Two independent, internally-compensated op-amps in one chip, designed to run off a single supply — the classic choice for comparators, sensor amplification, and signal conditioning in beginner analog circuits.",
+"specs": [
+    { "label": "Supply voltage (single supply)", "value": "3V - 32V" },
+    { "label": "Supply voltage (dual supply)", "value": "±1.5V - ±16V" },
+    { "label": "Output current per channel", "value": "~20mA (source/sink)" },
+    { "label": "Gain bandwidth product", "value": "0.7MHz (typ, LM358/LM358A)" },
+    { "label": "Input offset voltage", "value": "2mV typ / 7mV max" }
+],
+"pins": [
+    { "number": 1, "name": "OUT1", "function": "Output of amplifier A" },
+    { "number": 2, "name": "IN1-", "function": "Inverting input of amplifier A" },
+    { "number": 3, "name": "IN1+", "function": "Non-inverting input of amplifier A" },
+    { "number": 4, "name": "V-", "function": "Negative supply / ground (single-supply operation)" },
+    { "number": 5, "name": "IN2+", "function": "Non-inverting input of amplifier B" },
+    { "number": 6, "name": "IN2-", "function": "Inverting input of amplifier B" },
+    { "number": 7, "name": "OUT2", "function": "Output of amplifier B" },
+    { "number": 8, "name": "V+", "function": "Positive supply voltage" }
+],
+"links": [
+    { "label": "Datasheet", "url": "https://www.ti.com/lit/ds/symlink/lm358.pdf" },
+    { "label": "Experiments with LM358", "url": "https://www.buildcircuit.com/experiment-with-lm358/"}
+],
+"buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+],
+"related": ["NE555", "CD4017", "74hc595"],
+"related_ex": ["LM324", "LM741", "TL072"]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "soil-moisture-sensor",
+  "name": "Soil Moisture Sensor",
+  "category": "Sensors",
+  "aliases": ["YL-69", "YL-38", "Soil Hygrometer Module"],
+  "package": "Probe + LM393 comparator board",
+  "image": "/images/soil-moisture-sensor.webp",
+  "thumbnail": "/thumbnail/soil-moisture-sensor.webp",
+  "summary": "Two-part module — a probe that goes into soil, plus a small board that reads it. Gives both an analog reading (how moist the soil is) and a digital on/off signal (moist or dry, threshold set by an onboard trimpot). This covers the common cheap resistive version; capacitive versions (which corrode less) exist too and are wired the same way.",
+  "specs": [
+    { "label": "Type", "value": "Resistive (LM393-based comparator board)" },
+    { "label": "Supply voltage", "value": "3.3V - 5V" },
+    { "label": "Output", "value": "Analog (AO) + digital threshold (DO)" },
+    { "label": "Threshold adjustment", "value": "Onboard potentiometer" }
+  ],
+  "pins": [
+    { "number": 1, "name": "VCC", "function": "Power supply" },
+    { "number": 2, "name": "GND", "function": "Ground" },
+    { "number": 3, "name": "AO", "function": "Analog moisture reading" },
+    { "number": 4, "name": "DO", "function": "Digital output (moist/dry threshold)" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://handsontec.com/dataspecs/sensor/Soil%20Moisture%20Sensor.pdf"},
+    { "label": "Arduino with Soil Moisture Sensor Tutorial", "url": "https://circuitdigest.com/microcontroller-projects/interfacing-soil-moisture-sensor-with-arduino-uno" },
+    { "label": "Reference guide", "url": "https://lastminuteengineers.com/soil-moisture-sensor-arduino-tutorial/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["dht11", "capacitive-soil-moisture-v1-2", "rain-sensor-module", "ph-sensor-module", "dht22"]
+}

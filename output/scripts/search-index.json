@@ -1,0 +1,404 @@
+[
+  {
+    "id": "16x2-lcd-i2c",
+    "name": "16x2 LCD (I2C)",
+    "category": "Displays",
+    "aliases": [
+      "16x2 Character LCD",
+      "1602 LCD",
+      "HD44780 LCD"
+    ],
+    "summary": "16-character, 2-line text display using the standard HD44780 controller. Most hobbyists add a small I2C backpack board on top — it solders directly onto all 16 pins and exposes just 4 wires (GND, VCC, SDA, SCL) to connect to your MCU, so you don't have to wire all 16 pins yourself.",
+    "related": [
+      "ssd1306-oled",
+      "nokia-5110-lcd",
+      "7-segment-display"
+    ],
+    "url": "/components/displays/16x2-lcd-i2c.html"
+  },
+  {
+    "id": "5v-relay-module",
+    "name": "5V Relay Module",
+    "category": "Power",
+    "aliases": [
+      "SRD-05VDC-SL-C Relay Module",
+      "1-Channel Relay Board"
+    ],
+    "summary": "Single-channel relay board that lets a low-voltage logic signal (5V) switch a high-power AC or DC load. Isolates the microcontroller from mains-level circuits — go-to part for controlling lamps, pumps, and appliances.",
+    "related": [
+      "L298N",
+      "l293d",
+      "lm2596",
+      "mt3608"
+    ],
+    "url": "/components/power/5v-relay-module.html"
+  },
+  {
+    "id": "7-segment-display",
+    "name": "7-Segment Display",
+    "category": "Displays",
+    "aliases": [
+      "Single Digit 7-Segment",
+      "7-Seg LED Display"
+    ],
+    "summary": "Displays a single digit (0-9) using 7 LED segments plus a decimal point. Comes in two types — common cathode and common anode — which wire up oppositely, so check which type you have before wiring. Pin layout below is the widely-used generic 10-pin layout; exact pin order can vary slightly by manufacturer, so double-check against your specific part.",
+    "related": [
+      "ssd1306-oled",
+      "16x2-lcd-i2c",
+      "nokia-5110-lcd"
+    ],
+    "url": "/components/displays/7-segment-display.html"
+  },
+  {
+    "id": "74hc595",
+    "name": "74HC595",
+    "category": "ICs",
+    "aliases": [
+      "74HC595 Shift Register",
+      "SN74HC595",
+      "8-bit Shift Register"
+    ],
+    "summary": "8-bit serial-in, parallel-out shift register. Lets you control 8 output pins (like LEDs or a 7-segment display) using just 3 microcontroller pins — commonly chained together to control many outputs at once.",
+    "related": [
+      "lm358",
+      "cd4017",
+      "ne555"
+    ],
+    "url": "/components/ics/74hc595.html"
+  },
+  {
+    "id": "a4988",
+    "name": "A4988",
+    "category": "Modules",
+    "aliases": [
+      "A4988 Stepper Motor Driver",
+      "A4988 Stepstick"
+    ],
+    "summary": "Microstepping bipolar stepper motor driver module. Handles current regulation and step sequencing internally — only needs STEP and DIR pulses from a microcontroller, standard in 3D printers, CNC, and camera sliders.",
+    "related": [
+      "L298N",
+      "L293D"
+    ],
+    "url": "/components/modules/a4988.html"
+  },
+  {
+    "id": "arduino-uno-r3",
+    "name": "Arduino Uno R3",
+    "category": "MCUs",
+    "aliases": [
+      "Arduino Uno",
+      "ATmega328P Board"
+    ],
+    "summary": "The classic beginner microcontroller board, built around the ATmega328P chip. Simple, reliable, huge community support — the default choice for first electronics projects, though it has no built-in Wi-Fi/Bluetooth.",
+    "related": [
+      "esp32-wroom-32",
+      "raspberry-pi-pico",
+      "esp8266-nodemcu"
+    ],
+    "url": "/components/mcus/arduino-uno-r3.html"
+  },
+  {
+    "id": "bno086",
+    "name": "BNO086",
+    "category": "Sensors",
+    "aliases": [
+      "BNO080",
+      "9-axis IMU"
+    ],
+    "summary": "9-axis IMU with on-chip sensor fusion — outputs ready-to-use orientation data. Instead of raw accelerometer/ gyroscope/ magnetometer values, it outputs ready-to-use orientation data so the host MCU doesn't need to run its own fusion algorithm. Supports I2C, SPI, and UART; protocol is selected using the PS0/PS1 pins. Interface pin names shown are chip-accurate, but exact 28-pad LGA numbering isn't verified against the datasheet here — check before PCB layout.",
+    "related": [
+      "dht11",
+      "hc-sr04",
+      "hc05"
+    ],
+    "url": "/components/sensors/bno086.html"
+  },
+  {
+    "id": "cd4017",
+    "name": "CD4017",
+    "category": "ICs",
+    "aliases": [
+      "CD4017 Decade Counter",
+      "4017 Johnson Counter"
+    ],
+    "summary": "CMOS decade counter/divider IC. Turns a stream of clock pulses into 10 sequential decoded outputs (Q0-Q9) — the classic partner for a 555 timer in LED chasers, sequencers, and simple event counters.",
+    "related": [
+      "NE555",
+      "74HC595",
+      "LM358"
+    ],
+    "url": "/components/ics/cd4017.html"
+  },
+  {
+    "id": "dht11",
+    "name": "DHT11",
+    "category": "Sensors",
+    "aliases": [
+      "DHT-11",
+      "Digital Temperature Humidity Sensor Module"
+    ],
+    "summary": "Simple digital temperature and humidity sensor. Cheap and beginner-friendly, but slow (1 reading per second) and low-accuracy compared to DHT22/ BME280 — fine for basic weather stations or learning projects, not for precise measurements.",
+    "related": [
+      "soil-moisture-sensor",
+      "hc-sr04",
+      "hc05",
+      "bno086"
+    ],
+    "url": "/components/sensors/dht11.html"
+  },
+  {
+    "id": "esp32-wroom-32",
+    "name": "ESP32-WROOM-32",
+    "category": "MCUs",
+    "aliases": [
+      "ESP32 DevKit V1",
+      "ESP32 DevKitC",
+      "ESP-WROOM-32",
+      "ESP32 Dev Board"
+    ],
+    "summary": "Common ESP32-WROOM-32 38-pin DevKit V1 layout. Dual-core Wi-Fi + Bluetooth microcontroller module, the most popular ESP32 dev board for hobby projects. Has 38 GPIO pins covering ADC, I2C, SPI, UART, and PWM, so it can replace an Arduino in most projects while adding built-in wireless.",
+    "related": [
+      "ESP8266-nodemcu",
+      "Arduino-Uno-R3",
+      "Raspberry-Pi-Pico"
+    ],
+    "url": "/components/mcus/esp32-wroom-32.html"
+  },
+  {
+    "id": "esp8266-nodemcu",
+    "name": "ESP8266 (NodeMCU)",
+    "category": "MCUs",
+    "aliases": [
+      "NodeMCU v1.0",
+      "NodeMCU DevKit",
+      "ESP-12E Board",
+      "Amica NodeMCU"
+    ],
+    "summary": "Cheap Wi-Fi microcontroller board built around the ESP8266 chip, the predecessor to the ESP32. No Bluetooth, fewer GPIO pins than an ESP32, but very popular for simple Wi-Fi projects. Full 30-pin layout below is the common Amica NodeMCU V1.0 board — power/ground pins repeat across the header, and the S1/S2/S3/SC/S0/SK flash pins can vary slightly by manufacturer, so check against your specific board.",
+    "related": [
+      "esp32-wroom-32",
+      "Arduino-Uno-R3",
+      "Raspberry-Pi-Pico"
+    ],
+    "url": "/components/mcus/esp8266-nodemcu.html"
+  },
+  {
+    "id": "hc05",
+    "name": "HC-05",
+    "category": "Modules",
+    "aliases": [
+      "HC-05 Bluetooth Module",
+      "Serial Bluetooth Module"
+    ],
+    "summary": "Serial (SPP) Bluetooth module for wireless UART communication. Can act as master or slave, making it a simple way to add wireless control or telemetry to Arduino-class boards.",
+    "related": [
+      "esp32-wroom-32",
+      "esp8266-nodemcu",
+      "dht11",
+      "l298n",
+      "l293d"
+    ],
+    "url": "/components/modules/hc05.html"
+  },
+  {
+    "id": "hc-sr04",
+    "name": "HC-SR04 Ultrasonic",
+    "category": "Sensors",
+    "aliases": [
+      "HC-SR04",
+      "Ultrasonic Distance Sensor"
+    ],
+    "summary": "Ultrasonic distance sensor — sends a sound pulse and times the echo to measure distance. Cheap, simple, and one of the most common beginner sensors for obstacle detection or parking-sensor style projects.",
+    "related": [
+      "soil-moisture-sensor",
+      "dht11",
+      "hc05",
+      "bno086"
+    ],
+    "url": "/components/sensors/hc-sr04.html"
+  },
+  {
+    "id": "l293d",
+    "name": "L293D",
+    "category": "Modules",
+    "aliases": [
+      "L293D Motor Driver IC",
+      "Quadruple Half-H Driver"
+    ],
+    "summary": "Dual H-bridge motor driver IC. Drives two DC motors (or one stepper) with built-in flyback diodes — lighter-duty, lower-current alternative to the L298N, popular for small robot chassis kits.",
+    "related": [
+      "L298N",
+      "A4988"
+    ],
+    "url": "/components/modules/l293d.html"
+  },
+  {
+    "id": "l298n",
+    "name": "L298N",
+    "category": "Modules",
+    "aliases": [
+      "L298N Motor Driver Module",
+      "Dual H-Bridge Motor Driver"
+    ],
+    "summary": "Dual H-bridge motor driver module. Controls the direction and speed of two DC motors, or one stepper motor, from logic-level signals — the go-to cheap driver for beginner robotics and RC car builds.",
+    "related": [
+      "L293D",
+      "A4988",
+      "ESP32-WROOM-32"
+    ],
+    "url": "/components/modules/l298n.html"
+  },
+  {
+    "id": "lm2596",
+    "name": "LM2596",
+    "category": "Power",
+    "aliases": [
+      "LM2596S",
+      "LM2596 Buck Converter Module",
+      "DC-DC Step Down Module"
+    ],
+    "summary": "Adjustable step-down (buck) converter module. Takes a higher DC input voltage and brings it down to a lower, regulated output — commonly used to power 5V or 3.3V electronics from a battery or higher-voltage supply. Output voltage is set with the onboard potentiometer.",
+    "related": [
+      "MT3608",
+      "tp4056",
+      "5v-relay-module",
+      "lm358"
+    ],
+    "url": "/components/power/lm2596.html"
+  },
+  {
+    "id": "lm358",
+    "name": "LM358",
+    "category": "ICs",
+    "aliases": [
+      "LM358 Dual Op-Amp",
+      "LM358N"
+    ],
+    "summary": "Dual operational amplifier IC. Two independent, internally-compensated op-amps in one chip, designed to run off a single supply — the classic choice for comparators, sensor amplification, and signal conditioning in beginner analog circuits.",
+    "related": [
+      "NE555",
+      "CD4017",
+      "74hc595"
+    ],
+    "url": "/components/ics/lm358.html"
+  },
+  {
+    "id": "mt3608",
+    "name": "MT3608",
+    "category": "Power",
+    "aliases": [
+      "MT3608 Boost Converter",
+      "DC-DC Step Up Module"
+    ],
+    "summary": "Adjustable step-up (boost) converter module — the opposite of the LM2596. Takes a lower DC input voltage and boosts it to a higher regulated output, commonly used to get 9V/12V from a single battery. Output voltage is set with the onboard potentiometer. Some modules only expose the 4 power pins (IN+/IN-/OUT+/OUT-); SW and FB are internal on those and not physically accessible.",
+    "related": [
+      "lm2596",
+      "tp4056",
+      "5v-relay-module",
+      "lm358"
+    ],
+    "url": "/components/power/mt3608.html"
+  },
+  {
+    "id": "ne555",
+    "name": "NE555",
+    "category": "ICs",
+    "aliases": [
+      "555 Timer",
+      "NE555P",
+      "555 IC"
+    ],
+    "summary": "The classic 555 timer IC used to generate precise time delays or oscillating signals. — astable mode for repeating pulses (like blinking LEDs or tone generation), monostable mode for a single timed pulse. One of the most widely used ICs ever made.",
+    "related": [
+      "lm358",
+      "cd4017",
+      "74hc595"
+    ],
+    "url": "/components/ics/ne555.html"
+  },
+  {
+    "id": "nokia-5110-lcd",
+    "name": "Nokia 5110 LCD",
+    "category": "Displays",
+    "aliases": [
+      "PCD8544 LCD",
+      "Nokia 5110 Display Module"
+    ],
+    "summary": "Small 84x48 monochrome LCD, from Nokia phones, now sold as a cheap breakout module. Uses the PCD8544 controller. Runs on SPI and needs 3.3V — most modules aren't 5V tolerant, so check before connecting directly to a 5V board.",
+    "related": [
+      "ssd1306-oled",
+      "16x2-lcd-i2c",
+      "7-segment-display"
+    ],
+    "url": "/components/displays/nokia-5110-lcd.html"
+  },
+  {
+    "id": "raspberry-pi-pico",
+    "name": "Raspberry Pi Pico",
+    "category": "MCUs",
+    "aliases": [
+      "RP2040 Board",
+      "Pico"
+    ],
+    "summary": "Small, cheap microcontroller board built around the RP2040 chip. No built-in Wi-Fi/Bluetooth (that's the separate Pico W) — this is the base version, good for simple sensor/control projects where you don't need wireless. Full 40-pin GPIO header shown; exact I2C/SPI/UART alternate-function mapping per pin should be checked against the official datasheet before critical use.",
+    "related": [
+      "esp32-wroom-32",
+      "arduino-uno-r3",
+      "ESP8266-nodemcu"
+    ],
+    "url": "/components/mcus/raspberry-pi-pico.html"
+  },
+  {
+    "id": "soil-moisture-sensor",
+    "name": "Soil Moisture Sensor",
+    "category": "Sensors",
+    "aliases": [
+      "YL-69",
+      "YL-38",
+      "Soil Hygrometer Module"
+    ],
+    "summary": "Two-part module — a probe that goes into soil, plus a small board that reads it. Gives both an analog reading (how moist the soil is) and a digital on/off signal (moist or dry, threshold set by an onboard trimpot). This covers the common cheap resistive version; capacitive versions (which corrode less) exist too and are wired the same way.",
+    "related": [
+      "dht11",
+      "capacitive-soil-moisture-v1-2",
+      "rain-sensor-module",
+      "ph-sensor-module",
+      "dht22"
+    ],
+    "url": "/components/sensors/soil-moisture-sensor.html"
+  },
+  {
+    "id": "ssd1306-oled",
+    "name": "SSD1306 OLED (128x64)",
+    "category": "Displays",
+    "aliases": [
+      "0.96 inch OLED",
+      "128x64 OLED Display",
+      "I2C OLED Module"
+    ],
+    "summary": "Small monochrome OLED display driven by the SSD1306 controller. Needs no backlight, draws very little power, and is a common way to show sensor readings, menus, or status text in Arduino/ ESP32 projects.",
+    "related": [
+      "Nokia-5110-LCD",
+      "16x2-LCD-I2C",
+      "7-segment-display"
+    ],
+    "url": "/components/displays/ssd1306-oled.html"
+  },
+  {
+    "id": "tp4056",
+    "name": "TP4056",
+    "category": "Power",
+    "aliases": [
+      "TP4056 Li-ion Charger Module",
+      "TP4056 with Protection",
+      "Type-C TP4056"
+    ],
+    "summary": "Single-cell Li-ion/Li-Po battery charger module. Charges from USB (Micro-USB or USB-C depending on the board). This covers the common 'with protection' version, which adds a separate protection chip (DW01A + FS8205A) to prevent over-discharge, over-current, and short circuit — plain TP4056-only boards exist too and skip the OUT+/OUT- pins.",
+    "related": [
+      "lm2596",
+      "MT3608",
+      "5v-relay-module"
+    ],
+    "url": "/components/power/tp4056.html"
+  }
+]

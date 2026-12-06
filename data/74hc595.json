@@ -1,0 +1,46 @@
+{
+  "id": "74hc595",
+  "name": "74HC595",
+  "category": "ICs",
+  "aliases": ["74HC595 Shift Register", "SN74HC595", "8-bit Shift Register"],
+  "package": "DIP-16",
+  "image": "/images/74hc595.webp",
+  "thumbnail": "/thumbnail/74hc595.webp",
+  "summary": "8-bit serial-in, parallel-out shift register. Lets you control 8 output pins (like LEDs or a 7-segment display) using just 3 microcontroller pins — commonly chained together to control many outputs at once.",
+  "specs": [
+    { "label": "Type", "value": "8-bit serial-in, parallel-out shift register" },
+    { "label": "Supply voltage", "value": "2V - 6V (typically 5V)" },
+    { "label": "Interface", "value": "3-wire (Data, Clock, Latch)" },
+    { "label": "Output current", "value": "Up to ~35mA per pin" }
+  ],
+  "pins": [
+    { "number": 1, "name": "Q1", "function": "Parallel output 1" },
+    { "number": 2, "name": "Q2", "function": "Parallel output 2" },
+    { "number": 3, "name": "Q3", "function": "Parallel output 3" },
+    { "number": 4, "name": "Q4", "function": "Parallel output 4" },
+    { "number": 5, "name": "Q5", "function": "Parallel output 5" },
+    { "number": 6, "name": "Q6", "function": "Parallel output 6" },
+    { "number": 7, "name": "Q7", "function": "Parallel output 7" },
+    { "number": 8, "name": "GND", "function": "Ground" },
+    { "number": 9, "name": "Q7' (SER OUT)", "function": "Serial output, for chaining to next chip" },
+    { "number": 10, "name": "MR", "function": "Master reset (active low)" },
+    { "number": 11, "name": "SH_CP", "function": "Shift register clock" },
+    { "number": 12, "name": "ST_CP", "function": "Storage/latch clock" },
+    { "number": 13, "name": "OE", "function": "Output enable (active low)" },
+    { "number": 14, "name": "DS (SER)", "function": "Serial data input" },
+    { "number": 15, "name": "Q0", "function": "Parallel output 0" },
+    { "number": 16, "name": "VCC", "function": "Power supply" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://www.ti.com/lit/ds/symlink/sn74hc595.pdf" },
+    { "label": "74HC595 interfacing with Arduino", "url": "https://lastminuteengineers.com/74hc595-shift-register-arduino-tutorial/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["lm358", "cd4017", "ne555"],
+  "related_ex": ["mcp23017", "max7219-led-matrix", "ws2812b", "74hc165"]
+}

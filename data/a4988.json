@@ -1,0 +1,46 @@
+{
+"id": "a4988",
+"name": "A4988",
+"category": "Modules",
+"aliases": ["A4988 Stepper Motor Driver", "A4988 Stepstick"],
+"package": "Breakout module (16-pin carrier board)",
+"image": "/images/a4988.webp",
+"thumbnail": "/thumbnail/a4988.webp",
+"summary": "Microstepping bipolar stepper motor driver module. Handles current regulation and step sequencing internally — only needs STEP and DIR pulses from a microcontroller, standard in 3D printers, CNC, and camera sliders.",
+"specs": [
+    { "label": "Motor supply (VMOT)", "value": "8V - 35V" },
+    { "label": "Logic supply (VDD)", "value": "3V - 5.5V" },
+    { "label": "Max current per phase", "value": "1A continuous, 2A peak (with heatsink)" },
+    { "label": "Microstepping", "value": "Full, 1/2, 1/4, 1/8, 1/16 step" }
+],
+"pins": [
+    { "number": 1, "name": "ENABLE", "function": "Active LOW - enables motor outputs" },
+    { "number": 2, "name": "MS1", "function": "Microstep resolution select bit 1" },
+    { "number": 3, "name": "MS2", "function": "Microstep resolution select bit 2" },
+    { "number": 4, "name": "MS3", "function": "Microstep resolution select bit 3" },
+    { "number": 5, "name": "RESET", "function": "Active LOW - resets driver (tie to SLEEP for normal use)" },
+    { "number": 6, "name": "SLEEP", "function": "Active LOW - puts driver in low-power sleep mode" },
+    { "number": 7, "name": "STEP", "function": "Rising edge advances motor one (micro)step" },
+    { "number": 8, "name": "DIR", "function": "Sets rotation direction" },
+    { "number": 9, "name": "VMOT", "function": "Motor power supply, 8V-35V" },
+    { "number": 10, "name": "GND", "function": "Motor supply ground" },
+    { "number": 11, "name": "1B", "function": "Stepper coil 1 output" },
+    { "number": 12, "name": "1A", "function": "Stepper coil 1 output" },
+    { "number": 13, "name": "2A", "function": "Stepper coil 2 output" },
+    { "number": 14, "name": "2B", "function": "Stepper coil 2 output" },
+    { "number": 15, "name": "GND", "function": "Logic ground" },
+    { "number": 16, "name": "VDD", "function": "Logic supply, 3-5.5V" }
+],
+"links": [
+    { "label": "Datasheet", "url": "https://www.pololu.com/file/0J450/A4988.pdf" },
+    { "label": "Controlling Stepper Motor with A4988 + Arduino", "url": "https://howtomechatronics.com/tutorials/arduino/how-to-control-stepper-motor-with-a4988-driver-and-arduino/"}
+],
+"buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+],
+"related": ["L298N", "L293D"],
+"related_ex": ["DRV8825", "TMC2208", "ULN2003", "NEMA17 Stepper Motor"]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "ssd1306-oled",
+  "name": "SSD1306 OLED (128x64)",
+  "category": "Displays",
+  "aliases": ["0.96 inch OLED", "128x64 OLED Display", "I2C OLED Module"],
+  "package": "4-pin PCB module",
+  "image": "/images/ssd1306-oled.webp",
+  "thumbnail": "/thumbnail/ssd1306-oled.webp",
+  "summary": "Small monochrome OLED display driven by the SSD1306 controller. Needs no backlight, draws very little power, and is a common way to show sensor readings, menus, or status text in Arduino/ ESP32 projects.",
+  "specs": [
+    { "label": "Interface", "value": "I2C (some variants also support SPI)" },
+    { "label": "Resolution", "value": "128 x 64 pixels" },
+    { "label": "Supply voltage", "value": "3.3V - 5V" },
+    { "label": "Display type", "value": "Monochrome OLED" },
+    { "label": "Driver IC", "value": "SSD1306" }
+  ],
+  "pins": [
+    { "number": 1, "name": "VCC", "function": "Power supply" },
+    { "number": 2, "name": "GND", "function": "Ground" },
+    { "number": 3, "name": "SCL", "function": "I2C clock" },
+    { "number": 4, "name": "SDA", "function": "I2C data" }
+  ],
+  "links": [
+    { "label": "Datasheet", "url": "https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf" },
+    { "label": "Manufacturer page", "url": "https://www.solomon-systech.com/" },
+    { "label": "Guide for I2C OLED Display with Arduino", "url": "https://randomnerdtutorials.com/guide-for-oled-display-with-arduino/" }
+  ],
+  "buylinks": [
+    { "label": "Amazon", "url": "/error.html" },
+    { "label": "Robu.in", "url": "/error.html" },
+    { "label": "flipkart", "url": "/error.html" },
+    { "label": "aliexpress", "url": "/error.html" }
+  ],
+  "related": ["Nokia-5110-LCD", "16x2-LCD-I2C", "7-segment-display"],
+  "related_ex": ["ST7789-TFT", "ILI9341-TFT", "SH1106-OLED"]
+}
